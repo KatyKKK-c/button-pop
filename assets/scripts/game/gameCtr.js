@@ -240,7 +240,7 @@ cc.Class({
         }
         if (gameInit) return;
         if (hitBottom) {
-            this.showGameOver('A button crossed the line — level failed', 'Shots: ' + this.firedRounds, true);
+            this.showGameOver('Button crossed the line', 'Shots: ' + this.firedRounds, true);
             return;
         }
         this.finishRoundAfterDrop();
@@ -575,7 +575,7 @@ cc.Class({
         bg.fill();
         this.failTitle = this.makeText(root, 'reason', '', 0, 130, 38, cc.color(108, 45, 42));
         this.failDetail = this.makeText(root, 'detail', '', 0, 64, 29, cc.color(93, 56, 50));
-        this.reviveButton = this.makeFailureButton(root, 'revive', 'Watch video to revive · 1 star max', -13, true, this.clickBtnRevive);
+        this.reviveButton = this.makeFailureButton(root, 'revive', 'Revive · 1★ max', -13, true, this.clickBtnRevive);
         this.retryButton = this.makeFailureButton(root, 'retry', 'Try again', -39, false, this.clickBtnRestart);
         this.backButton = this.makeFailureButton(root, 'back', 'Level select', -127, false, this.clickBtnBack);
     },
@@ -600,7 +600,7 @@ cc.Class({
     updateReviveButton() {
         const offer = this.bottomFailure && !this.roundAssisted && RewardedRevive.canOffer();
         this.reviveButton.node.active = offer;
-        this.reviveButton.label.string = this.revivePending ? 'Opening video…' : 'Watch video to revive · 1 star max';
+        this.reviveButton.label.string = this.revivePending ? 'Opening video…' : 'Revive · 1★ max';
         this.retryButton.node.y = offer ? -88 : -39;
         this.backButton.node.y = offer ? -163 : -127;
     },
@@ -746,10 +746,10 @@ cc.Class({
         addLabel(panel, 'tutorialTitle', 'How to play', 162, 42, 54, textColor);
         addLabel(panel, 'tutorialInstructions',
             ['Drag to aim, release to shoot',
-                'One volley counts as one shot',
+                'One volley = one shot',
                 'Hit numbers to clear buttons',
-                'A numbered button crossing the red line ends the run',
-                'Bonus items vanish at the bottom'].join('\n'),
+                'Keep buttons above the line',
+                'Bonuses vanish at the bottom'].join('\n'),
             18, 34, 46, textColor);
 
         var startButton = new cc.Node('tutorialStartButton');
