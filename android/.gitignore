@@ -8,3 +8,6 @@ ButtonPop.apk
 *.keystore
 *.jks
 keystore-password.txt
+
+# apksigner v4 side file
+*.idsig
