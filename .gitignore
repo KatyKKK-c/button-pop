@@ -1,0 +1,17 @@
+# Cocos Creator generated
+build/
+library/
+local/
+temp/
+profiles/
+packages/
+
+# WeChat DevTools local settings
+project.private.config.json
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
