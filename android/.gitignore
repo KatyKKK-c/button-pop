@@ -1,0 +1,10 @@
+# Generated while building the APK
+assets/www/
+build/
+gen/
+ButtonPop.apk
+
+# Never commit signing material
+*.keystore
+*.jks
+keystore-password.txt
