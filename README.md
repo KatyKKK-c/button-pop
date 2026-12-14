@@ -4,6 +4,12 @@
 
 Drag to aim, release to launch a volley of balls, and bounce them into numbered buttons to chip the numbers down to zero. Every shot drops the stack one row: clear all falling buttons before a numbered one crosses the red line.
 
+<p align="center">
+  <img src="docs/screenshots/hall.png" width="240" alt="Button Pop level select" />
+  <img src="docs/screenshots/aim.png" width="240" alt="Aiming a volley" />
+  <img src="docs/screenshots/action.png" width="240" alt="Balls breaking numbered buttons" />
+</p>
+
 ## Features
 
 - 100 playable levels (`assets/resources/map/mapdata1.txt` … `mapdata100.txt`)
@@ -12,6 +18,12 @@ Drag to aim, release to launch a volley of balls, and bounce them into numbered 
 - Star ratings and best-shot records stored locally (level 1 is pre-tuned; tune the rest in `LevelStars.js`)
 - First-run tutorial in English
 - Optional rewarded-video revive, disabled until you plug in your own WeChat ad-unit ID
+
+## Screenshots
+
+| How to play | Pause menu |
+| :-: | :-: |
+| <img src="docs/screenshots/tutorial.png" width="300" alt="How to play" /> | <img src="docs/screenshots/pause.png" width="300" alt="Pause menu" /> |
 
 ## Run it
 
