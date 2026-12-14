@@ -306,8 +306,9 @@ cc.Class({
             cc.director.loadScene('hall');
             return;
         }
-        const text = 'Level ' + level + ' cleared · ' + this.firedRounds + ' shots · ' + result.stars + ' stars' +
-            (result.saved ? '' : ' (not saved)');
+        const text = 'Level ' + level + ' cleared · ' + this.firedRounds +
+            (this.firedRounds === 1 ? ' shot · ' : ' shots · ') + result.stars +
+            (result.stars === 1 ? ' star' : ' stars') + (result.saved ? '' : ' (not saved)');
         if (this.clearLabel) {
             this.clearLabel.string = text;
             this.scheduleOnce(() => {
